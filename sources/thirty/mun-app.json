@@ -1,0 +1,31 @@
+{
+ "event": "Crisis committee",
+ "q1": {
+  "stem": "Which of these is a common way to yield time after a speech?",
+  "choices": [
+   "Yield to the secretary-general",
+   "Yield to the chair",
+   "Yield to the next topic",
+   "Yield to the audience"
+  ],
+  "answer": "Yield to the chair",
+  "answerIndex": 1,
+  "explanation": "The three common yields are to another delegate, to questions (points of information) and to the chair."
+ },
+ "q2": {
+  "stem": "In Model UN, who usually runs the committee session and enforces the rules of procedure?",
+  "choices": [
+   "The delegate with the most experience",
+   "The faculty advisor",
+   "The head delegate of the largest country",
+   "The chair (or dais)"
+  ],
+  "answer": "The chair (or dais)",
+  "answerIndex": 3,
+  "explanation": "The chair, often with other members of the dais, moderates debate, recognizes speakers and rules on motions and points."
+ },
+ "t_tap1": 1.54,
+ "t_next": 4.15,
+ "t_tap2": 5.42,
+ "duration": 7.45
+}

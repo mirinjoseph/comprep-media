@@ -1,0 +1,31 @@
+{
+ "event": "Public Forum Debate",
+ "q1": {
+  "stem": "What is a link in a PF argument?",
+  "choices": [
+   "A website address",
+   "A crossfire question",
+   "How the resolution leads to the impact",
+   "The judge's ballot"
+  ],
+  "answer": "How the resolution leads to the impact",
+  "answerIndex": 2,
+  "explanation": "The link connects the action to the result.\n\nWhy not the others:\n• “A website address”: Not in argument terms\n• “A crossfire question”: That's crossfire\n• “The judge's ballot”: That's the decision"
+ },
+ "q2": {
+  "stem": "Who speaks in Grand Crossfire?",
+  "choices": [
+   "Only the first speakers",
+   "Only the second speakers",
+   "All four debaters",
+   "The judge"
+  ],
+  "answer": "All four debaters",
+  "answerIndex": 2,
+  "explanation": "Grand Crossfire includes all four debaters.\n\nWhy not the others:\n• “Only the first speakers”: That's the first crossfire\n• “Only the second speakers”: That's the second crossfire\n• “The judge”: Judges don't take part"
+ },
+ "t_tap1": 1.53,
+ "t_next": 4.78,
+ "t_tap2": 6.08,
+ "duration": 8.15
+}

@@ -1,0 +1,31 @@
+{
+ "event": "Introduction to Business Concepts",
+ "q1": {
+  "stem": "A market with only one seller of a product is called what?",
+  "choices": [
+   "Monopoly",
+   "Oligopoly",
+   "Perfect competition",
+   "Cooperative"
+  ],
+  "answer": "Monopoly",
+  "answerIndex": 0,
+  "explanation": "A monopoly has a single seller and no close substitutes."
+ },
+ "q2": {
+  "stem": "Which phase of the business cycle is the lowest point before recovery begins?",
+  "choices": [
+   "Trough",
+   "Peak",
+   "Expansion",
+   "Boom"
+  ],
+  "answer": "Trough",
+  "answerIndex": 0,
+  "explanation": "The trough is the bottom of the cycle after contraction."
+ },
+ "t_tap1": 1.57,
+ "t_next": 4.22,
+ "t_tap2": 5.47,
+ "duration": 7.54
+}

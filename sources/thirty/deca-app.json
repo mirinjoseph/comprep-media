@@ -1,0 +1,31 @@
+{
+ "event": "Principles of Marketing",
+ "q1": {
+  "stem": "Which subject line is best for a professional email asking a manager for a meeting?",
+  "choices": [
+   "Hey!!! Need to talk to you about something",
+   "Request for meeting about the Q3 sales report",
+   "Quick question (please read when you can)",
+   "READ THIS NOW - URGENT MEETING NEEDED TODAY"
+  ],
+  "answer": "Request for meeting about the Q3 sales report",
+  "answerIndex": 1,
+  "explanation": "A clear, specific subject line tells the reader the purpose of the message."
+ },
+ "q2": {
+  "stem": "Which of the following is an example of nonverbal communication?",
+  "choices": [
+   "Sending a text message to confirm a meeting",
+   "Leaving a detailed voicemail for a client",
+   "Maintaining eye contact while listening",
+   "Writing a formal report"
+  ],
+  "answer": "Maintaining eye contact while listening",
+  "answerIndex": 2,
+  "explanation": "Nonverbal communication includes body language, facial expressions, gestures, and eye contact rather than words."
+ },
+ "t_tap1": 1.54,
+ "t_next": 4.76,
+ "t_tap2": 6.02,
+ "duration": 8.06
+}

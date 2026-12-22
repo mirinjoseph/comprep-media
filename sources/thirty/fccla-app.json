@@ -1,0 +1,31 @@
+{
+ "event": "Culinary Arts",
+ "q1": {
+  "stem": "A recipe yields 8 portions. You need 20. What is the conversion factor?",
+  "choices": [
+   "2.5",
+   "0.4",
+   "12",
+   "1.6"
+  ],
+  "answer": "2.5",
+  "answerIndex": 0,
+  "explanation": "Conversion factor = desired yield ÷ original yield. 20 ÷ 8 = 2.5.\n\nWhy not the others:\n• “0.4”: That is 8 ÷ 20, which is upside down\n• “12”: That is the difference, 20 − 8\n• “1.6”: That does not come from the yields given"
+ },
+ "q2": {
+  "stem": "How many cups are in 1 gallon?",
+  "choices": [
+   "8",
+   "16",
+   "12",
+   "32"
+  ],
+  "answer": "16",
+  "answerIndex": 1,
+  "explanation": "1 gallon = 4 quarts, 1 quart = 2 pints, and 1 pint = 2 cups, so 4 × 2 × 2 = 16 cups.\n\nWhy not the others:\n• “8”: Eight cups is half a gallon\n• “12”: Twelve cups is 3 quarts\n• “32”: Thirty-two cups is 2 gallons"
+ },
+ "t_tap1": 1.55,
+ "t_next": 4.82,
+ "t_tap2": 6.12,
+ "duration": 8.21
+}

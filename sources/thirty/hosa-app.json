@@ -1,0 +1,31 @@
+{
+ "event": "Medical Terminology",
+ "q1": {
+  "stem": "Nephritis is inflammation of which organ?",
+  "choices": [
+   "nerve",
+   "liver",
+   "joint",
+   "kidney"
+  ],
+  "answer": "kidney",
+  "answerIndex": 3,
+  "explanation": "Nephr/o means kidney."
+ },
+ "q2": {
+  "stem": "A chart notes erythema around a wound. This means the skin is",
+  "choices": [
+   "blue",
+   "yellow",
+   "pale",
+   "red"
+  ],
+  "answer": "red",
+  "answerIndex": 3,
+  "explanation": "Erythema is redness; cyanosis is blue, jaundice is yellow, pallor is paleness."
+ },
+ "t_tap1": 1.58,
+ "t_next": 4.35,
+ "t_tap2": 5.65,
+ "duration": 7.74
+}
