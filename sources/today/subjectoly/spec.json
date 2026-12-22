@@ -1,0 +1,39 @@
+{
+ "org": "any organizer",
+ "app": "/tmp/claude-0/s/238762115250/scratchpad/thirty/subjectoly/app.mp4",
+ "app_in": 0.050000000000000044,
+ "tap": 1.55,
+ "app_end": 4.67,
+ "music": {
+  "tense": "/home/user/compprep/tools/pov-promo/music/tense_3.mp3",
+  "lift": "/home/user/compprep/tools/pov-promo/music/lift.mp3"
+ },
+ "voice": "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/voice.wav",
+ "stt": "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/voice.stt.json",
+ "cues": [
+  "bus",
+  "lunch"
+ ],
+ "clips": [
+  "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/c1.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/c2.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/c3.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/c4.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/c5.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/c6.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/c7.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/c8.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/subjectoly/c9.mp4"
+ ],
+ "in": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  1.4,
+  0,
+  0,
+  0
+ ]
+}

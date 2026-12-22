@@ -1,0 +1,39 @@
+{
+ "org": "FBLA",
+ "app": "/tmp/claude-0/s/238762115250/scratchpad/thirty/fbla/app.mp4",
+ "app_in": 0.07000000000000006,
+ "tap": 1.57,
+ "app_end": 4.12,
+ "music": {
+  "tense": "/home/user/compprep/tools/pov-promo/music/tense_3.mp3",
+  "lift": "/home/user/compprep/tools/pov-promo/music/lift_3.mp3"
+ },
+ "voice": "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/voice.wav",
+ "stt": "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/voice.stt.json",
+ "cues": [
+  "bus",
+  "class"
+ ],
+ "clips": [
+  "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/c1.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/c2.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/c3.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/c4.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/c5.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/c6.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/c7.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/c8.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/fbla/c9.mp4"
+ ],
+ "in": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  1.4,
+  1.4,
+  0,
+  0
+ ]
+}

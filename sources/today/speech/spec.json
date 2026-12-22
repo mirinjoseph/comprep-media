@@ -1,0 +1,39 @@
+{
+ "org": "any organizer",
+ "app": "/tmp/claude-0/s/238762115250/scratchpad/thirty/speech/app.mp4",
+ "app_in": 0.030000000000000027,
+ "tap": 1.53,
+ "app_end": 4.680000000000001,
+ "music": {
+  "tense": "/home/user/compprep/tools/pov-promo/music/tense.mp3",
+  "lift": "/home/user/compprep/tools/pov-promo/music/lift.mp3"
+ },
+ "voice": "/tmp/claude-0/s/238762115250/scratchpad/today/speech/voice.wav",
+ "stt": "/tmp/claude-0/s/238762115250/scratchpad/today/speech/voice.stt.json",
+ "cues": [
+  "bus",
+  "class"
+ ],
+ "clips": [
+  "/tmp/claude-0/s/238762115250/scratchpad/today/speech/c1.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/speech/c2.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/speech/c3.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/speech/c4.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/speech/c5.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/speech/c6.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/speech/c7.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/speech/c8.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/speech/c9.mp4"
+ ],
+ "in": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  1.4,
+  1.4,
+  0,
+  0
+ ]
+}
