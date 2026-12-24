@@ -12,6 +12,7 @@ C={'pitt':{1:['hosa kids will watch','>one|one episode|of the pitt'],2:['start c
 'fbla':{1:['fbla kids will get','>one|one linkedin|connection'],2:['start calling it|a network','>then|then ask'],3:["how'd you know|I went to NLC"],4:["I don't know bro"],
 5:['you got endorsed|for leadership'],6:['it was your mom'],7:['your resume says|10 years of experience'],8:["you're sixteen"],9:['you ran for|chapter president','>unopposed|unopposed'],
 10:['you lost'],11:['and your whole study plan','>is|is guessing C'],12:['mine explains|every answer'],13:['see you at NLC','>how|how I got there'],14:['sign up at|compprep.app']}}[d]
+E='/home/user/compprep/memes/tools/end_card.mp4'  # the one end card for every video (Dec 24)
 G="format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
 sh=[]
 for i in range(1,15):
@@ -23,5 +24,5 @@ for i in range(1,15):
     sh.append({'video':f'../clips/{f}','vs':vs,'audio':'../vo.wav','as':a,'dur':round(b-a,3),'caps':caps})
     g=([G] if i<13 else [])+[v for v in vf if v]
     if g: sh[-1]['vf']=','.join(g)
-sh.append({'video':'../end.mp4','vs':0,'audio':'../end.mp4','as':0,'dur':2.2,'raw':True,'caps':[['',0]]})
+sh.append({'video':E,'vs':0,'audio':E,'as':0,'dur':2.2,'raw':True,'caps':[['',0]]})
 json.dump({'font':'/usr/share/fonts/truetype/freefont/FreeSansBold.ttf','black_end':False,'shots':sh},open(f'{d}/build/plan.json','w'),indent=1)
