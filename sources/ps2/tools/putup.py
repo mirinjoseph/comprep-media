@@ -17,7 +17,7 @@ for line in open(T):
     walk(json.loads(line))
 want=sys.argv[1:]; M=json.load(open('media.json')) if os.path.exists('media.json') else {}
 def put(n):
-    p=('pitt' if n[0]=='p' else 'hoodie')+f'/seg/{n[1:]}'; url,i,ct=U[n]
+    p={'p':'pitt','d':'hoodie','f':'fbla'}[n[0]]+f'/seg/{n[1:]}'; url,i,ct=U[n]
     r=subprocess.run(['curl','-s','-o','/dev/null','-w','%{http_code}','-X','PUT','-H',f'Content-Type: {ct}','-H','If-None-Match: *','--data-binary','@'+p,url],capture_output=True,text=True); return n,i,r.stdout
 with ThreadPoolExecutor(6) as ex:
     for n,i,c in ex.map(put,want): print(n,i,c); M[n]=i

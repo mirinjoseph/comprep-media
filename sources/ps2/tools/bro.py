@@ -2,7 +2,7 @@
 import cv2,json,numpy as np,sys
 o=[]
 for a in sys.argv[1:]:
-    d,n,vs=a.split(':'); X,Y={'pitt':(.508,.2),'hoodie':(.4875,.142)}[d]; c=json.load(open(f'{d}/cuts.json'))
+    d,n,vs=a.split(':'); X,Y={'pitt':(.508,.2),'hoodie':(.4875,.142),'fbla':(.502,.158)}[d]; c=json.load(open(f'{d}/cuts.json'))
     w=[x for x in json.load(open(f'{d}/vo.json'))['words'] if x['text'].lower().startswith('bro')][0]
     cap=cv2.VideoCapture(f'{d}/clips/{n}.mp4'); f0=int(round((w['start']-c[3]+float(vs))*24)); cap.set(1,max(0,f0-10)); r=[]
     for k in range(-10,8):

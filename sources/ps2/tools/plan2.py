@@ -8,7 +8,10 @@ C={'pitt':{1:['hosa kids will watch','>one|one episode|of the pitt'],2:['start c
 10:['you cried over a B+','>in|in biology'],11:['and your flashcards are|still in the plastic'],12:['I do mine|every day'],13:['see you at ILC','>how|how I got there'],14:['sign up at|compprep.app']},
 'hoodie':{1:['deca kids will sell','>one|one hoodie online'],2:['call themselves a founder|in ninth grade','>then|then ask'],3:["how'd you know|I went to ICDC"],4:["I don't know bro"],
 5:['you sent your mom|an invoice','>for|for the dishes'],6:['she sent back|the rent'],7:['you asked for a raise','>at|at your first job'],8:['it was orientation'],9:["you told the judge|you're a people person"],
-10:['you read it|off a card'],11:['and your only practice|judge is your mirror'],12:['mine talks back'],13:['see you at ICDC','>how|how I got there'],14:['sign up at|compprep.app']}}[d]
+10:['you read it|off a card'],11:['and your only practice|judge is your mirror'],12:['mine talks back'],13:['see you at ICDC','>how|how I got there'],14:['sign up at|compprep.app']},
+'fbla':{1:['fbla kids will get','>one|one linkedin|connection'],2:['start calling it|a network','>then|then ask'],3:["how'd you know|I went to NLC"],4:["I don't know bro"],
+5:['you got endorsed|for leadership'],6:['it was your mom'],7:['your resume says|10 years of experience'],8:["you're sixteen"],9:['you ran for|chapter president','>unopposed|unopposed'],
+10:['you lost'],11:['and your whole study plan','>is|is guessing C'],12:['mine explains|every answer'],13:['see you at NLC','>how|how I got there'],14:['sign up at|compprep.app']}}[d]
 G="format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
 sh=[]
 for i in range(1,15):
