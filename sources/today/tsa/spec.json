@@ -1,0 +1,39 @@
+{
+ "org": "TSA",
+ "app": "/tmp/claude-0/s/238762115250/scratchpad/thirty/tsa/app.mp4",
+ "app_in": 0.06000000000000005,
+ "tap": 1.56,
+ "app_end": 4.11,
+ "music": {
+  "tense": "/home/user/compprep/tools/pov-promo/music/tense_3.mp3",
+  "lift": "/home/user/compprep/tools/pov-promo/music/lift.mp3"
+ },
+ "voice": "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/voice.wav",
+ "stt": "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/voice.stt.json",
+ "cues": [
+  "shop",
+  "bus"
+ ],
+ "clips": [
+  "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/c1.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/c2.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/c3.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/c4.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/c5.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/c6.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/c7.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/c8.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/tsa/c9.mp4"
+ ],
+ "in": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  1.4,
+  1.4,
+  0,
+  0
+ ]
+}

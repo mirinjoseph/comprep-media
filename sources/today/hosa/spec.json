@@ -1,0 +1,35 @@
+{
+ "org": "HOSA",
+ "app": "/tmp/claude-0/s/238762115250/scratchpad/thirty/hosa/app.mp4",
+ "app_in": 0.08000000000000007,
+ "tap": 1.58,
+ "app_end": 4.25,
+ "music": {
+  "tense": "/home/user/compprep/tools/pov-promo/music/tense_4.mp3",
+  "lift": "/home/user/compprep/tools/pov-promo/music/lift_4.mp3"
+ },
+ "voice": "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/voice.wav",
+ "stt": "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/voice.stt.json",
+ "clips": [
+  "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/c1.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/c2.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/c3.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/c4.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/c5.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/c6.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/c7.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/c8.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/hosa/c9.mp4"
+ ],
+ "in": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  2.3,
+  2.6,
+  0,
+  0
+ ]
+}

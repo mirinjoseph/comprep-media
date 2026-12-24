@@ -1,0 +1,31 @@
+{
+ "event": "Artificial Intelligence",
+ "q1": {
+  "stem": "Banks use AI to flag unusual card transactions. This is an example of:",
+  "choices": [
+   "AI image generation",
+   "Anomaly or fraud detection",
+   "Speech-to-text recognition",
+   "Game-playing AI"
+  ],
+  "answer": "Anomaly or fraud detection",
+  "answerIndex": 1,
+  "explanation": "The model spots patterns that differ from normal behavior."
+ },
+ "q2": {
+  "stem": "AI-generated videos that realistically show people saying things they never said are called:",
+  "choices": [
+   "Epochs",
+   "Deepfakes",
+   "Datasets",
+   "Perceptrons"
+  ],
+  "answer": "Deepfakes",
+  "answerIndex": 1,
+  "explanation": "Deepfakes raise concerns about misinformation and fraud."
+ },
+ "t_tap1": 1.56,
+ "t_next": 4.21,
+ "t_tap2": 5.49,
+ "duration": 7.53
+}

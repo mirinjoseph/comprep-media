@@ -1,0 +1,39 @@
+{
+ "org": "DECA",
+ "app": "/tmp/claude-0/s/238762115250/scratchpad/thirty/deca/app.mp4",
+ "app_in": 0.040000000000000036,
+ "tap": 1.54,
+ "app_end": 4.66,
+ "music": {
+  "tense": "/home/user/compprep/tools/pov-promo/music/tense.mp3",
+  "lift": "/home/user/compprep/tools/pov-promo/music/lift.mp3"
+ },
+ "voice": "/tmp/claude-0/s/238762115250/scratchpad/today/deca/voice.wav",
+ "stt": "/tmp/claude-0/s/238762115250/scratchpad/today/deca/voice.stt.json",
+ "cues": [
+  "lunch",
+  "bus"
+ ],
+ "clips": [
+  "/tmp/claude-0/s/238762115250/scratchpad/today/deca/c1.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/deca/c2.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/deca/c3.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/deca/c4.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/deca/c5.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/deca/c6.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/deca/c7.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/deca/c8.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/deca/c9.mp4"
+ ],
+ "in": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1.4,
+  0,
+  0
+ ]
+}

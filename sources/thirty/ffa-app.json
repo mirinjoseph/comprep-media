@@ -1,0 +1,31 @@
+{
+ "event": "Creed Speaking",
+ "q1": {
+  "stem": "On the FFA emblem, the cross section of an ear of corn represents:",
+  "choices": [
+   "Unity",
+   "National scope",
+   "Wisdom",
+   "Labor"
+  ],
+  "answer": "Unity",
+  "answerIndex": 0,
+  "explanation": "Corn grows in every state, so it represents unity.\n\nWhy not the others:\n• “National scope”: The eagle represents national scope.\n• “Wisdom”: The owl represents wisdom.\n• “Labor”: The plow represents labor."
+ },
+ "q2": {
+  "stem": "Women became FFA members in 1969. How many years after the Creed's adoption was that?",
+  "choices": [
+   "35 years",
+   "29 years",
+   "39 years",
+   "41 years"
+  ],
+  "answer": "39 years",
+  "answerIndex": 2,
+  "explanation": "1969 minus 1930 equals 39 years.\n\nWhy not the others:\n• “35 years”: That would be 1965.\n• “29 years”: That would be 1959.\n• “41 years”: That would be 1971."
+ },
+ "t_tap1": 1.55,
+ "t_next": 4.92,
+ "t_tap2": 6.25,
+ "duration": 8.34
+}

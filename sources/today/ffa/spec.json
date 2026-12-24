@@ -1,0 +1,39 @@
+{
+ "org": "FFA",
+ "app": "/tmp/claude-0/s/238762115250/scratchpad/thirty/ffa/app.mp4",
+ "app_in": 0.050000000000000044,
+ "tap": 1.55,
+ "app_end": 4.82,
+ "music": {
+  "tense": "/home/user/compprep/tools/pov-promo/music/tense_3.mp3",
+  "lift": "/home/user/compprep/tools/pov-promo/music/lift_3.mp3"
+ },
+ "voice": "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/voice.wav",
+ "stt": "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/voice.stt.json",
+ "cues": [
+  "barn",
+  "bus"
+ ],
+ "clips": [
+  "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/c1.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/c2.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/c3.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/c4.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/c5.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/c6.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/c7.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/c8.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/ffa/c9.mp4"
+ ],
+ "in": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  1.4,
+  1.4,
+  0,
+  0
+ ]
+}

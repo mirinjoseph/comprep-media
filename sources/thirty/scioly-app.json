@@ -1,0 +1,31 @@
+{
+ "event": "Chemistry Lab",
+ "q1": {
+  "stem": "For a reaction with rate = k[A]^2, by what factor does the rate change when [A] doubles?",
+  "choices": [
+   "4",
+   "2",
+   "8",
+   "1"
+  ],
+  "answer": "4",
+  "answerIndex": 0,
+  "explanation": "Second order in A: doubling [A] multiplies the rate by 2^2 = 4."
+ },
+ "q2": {
+  "stem": "Raising the temperature speeds up most reactions because more collisions reach at least what energy?",
+  "choices": [
+   "Activation energy",
+   "Bond energy",
+   "Lattice energy",
+   "Ionization energy"
+  ],
+  "answer": "Activation energy",
+  "answerIndex": 0,
+  "explanation": "Collision theory: only collisions with at least the activation energy react, and a higher temperature gives more molecules that much energy."
+ },
+ "t_tap1": 1.56,
+ "t_next": 4.17,
+ "t_tap2": 5.46,
+ "duration": 7.52
+}

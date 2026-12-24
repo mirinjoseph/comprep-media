@@ -1,0 +1,234 @@
+{
+ "font": "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
+ "black_end": false,
+ "shots": [
+  {
+   "video": "../clips/1a.mp4",
+   "vs": 0.03,
+   "audio": "../vo.wav",
+   "as": 0.32,
+   "dur": 2.33,
+   "caps": [
+    [
+     "deca kids will sell",
+     0
+    ],
+    [
+     "one hoodie online",
+     1.14
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/2a.mp4",
+   "vs": 0.02,
+   "audio": "../vo.wav",
+   "as": 2.65,
+   "dur": 3.8,
+   "caps": [
+    [
+     "call themselves a founder|in ninth grade",
+     0
+    ],
+    [
+     "then ask",
+     2.71
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/3a.mp4",
+   "vs": 0.11,
+   "audio": "../vo.wav",
+   "as": 6.45,
+   "dur": 2.88,
+   "caps": [
+    [
+     "how'd you know|I went to ICDC",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/4c.mp4",
+   "vs": 0.0,
+   "audio": "../vo.wav",
+   "as": 9.33,
+   "dur": 1.12,
+   "caps": [
+    [
+     "I don't know bro",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/5a.mp4",
+   "vs": 0.16,
+   "audio": "../vo.wav",
+   "as": 10.45,
+   "dur": 2.42,
+   "caps": [
+    [
+     "you sent your mom|an invoice",
+     0
+    ],
+    [
+     "for the dishes",
+     1.35
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/6a.mp4",
+   "vs": 1.2,
+   "audio": "../vo.wav",
+   "as": 12.87,
+   "dur": 1.76,
+   "caps": [
+    [
+     "she sent back|the rent",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/7a.mp4",
+   "vs": 1.02,
+   "audio": "../vo.wav",
+   "as": 14.63,
+   "dur": 2.38,
+   "caps": [
+    [
+     "you asked for a raise",
+     0
+    ],
+    [
+     "at your first job",
+     1.05
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/8a.mp4",
+   "vs": 0.3,
+   "audio": "../vo.wav",
+   "as": 17.01,
+   "dur": 1.6,
+   "caps": [
+    [
+     "it was orientation",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/9a.mp4",
+   "vs": 0,
+   "audio": "../vo.wav",
+   "as": 18.61,
+   "dur": 2.4,
+   "caps": [
+    [
+     "you told the judge|you're a people person",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/10a.mp4",
+   "vs": 1.4,
+   "audio": "../vo.wav",
+   "as": 21.01,
+   "dur": 1.68,
+   "caps": [
+    [
+     "you read it|off a card",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/11a.mp4",
+   "vs": 0,
+   "audio": "../vo.wav",
+   "as": 22.69,
+   "dur": 2.68,
+   "caps": [
+    [
+     "and your only practice|judge is your mirror",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/12a.mp4",
+   "vs": 0.28,
+   "audio": "../vo.wav",
+   "as": 25.37,
+   "dur": 1.82,
+   "caps": [
+    [
+     "mine talks back",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/13a.mp4",
+   "vs": 0.03,
+   "audio": "../vo.wav",
+   "as": 27.19,
+   "dur": 3.3,
+   "caps": [
+    [
+     "see you at ICDC",
+     0
+    ],
+    [
+     "how I got there",
+     2.13
+    ]
+   ]
+  },
+  {
+   "video": "../clips/14a.mp4",
+   "vs": 1.25,
+   "audio": "../vo.wav",
+   "as": 30.49,
+   "dur": 2.461,
+   "caps": [
+    [
+     "sign up at|compprep.app",
+     0
+    ]
+   ]
+  },
+  {
+   "video": "../end.mp4",
+   "vs": 0,
+   "audio": "../end.mp4",
+   "as": 0,
+   "dur": 2.2,
+   "raw": true,
+   "caps": [
+    [
+     "",
+     0
+    ]
+   ]
+  }
+ ]
+}

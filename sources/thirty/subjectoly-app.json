@@ -1,0 +1,31 @@
+{
+ "event": "U.S. National Chemistry Olympiad (USNCO)",
+ "q1": {
+  "stem": "Which molecule is nonpolar?",
+  "choices": [
+   "H₂O",
+   "CO₂",
+   "NH₃",
+   "SO₂"
+  ],
+  "answer": "CO₂",
+  "answerIndex": 1,
+  "explanation": "CO₂ is linear (O=C=O). Its two polar C=O bond dipoles are equal and point in opposite directions, so they cancel and the molecule has no net dipole.\n\nWhy not the others:\n• “H₂O”: H₂O is bent, so its O–H bond dipoles do not cancel.\n• “NH₃”: NH₃ is pyramidal, so its N–H bond dipoles add to a net dipole.\n• “SO₂”: SO₂ is bent because S has a lone pair, so it has a net dipole."
+ },
+ "q2": {
+  "stem": "About how many joules equal one calorie of heat?",
+  "choices": [
+   "1.000 J",
+   "4.184 J",
+   "0.2390 J",
+   "418.4 J"
+  ],
+  "answer": "4.184 J",
+  "answerIndex": 1,
+  "explanation": "One calorie is the heat that raises 1 g of water by 1 °C, and it equals 4.184 J.\n\nWhy not the others:\n• “1.000 J”: 1.000 J is one joule, which is not a calorie.\n• “0.2390 J”: 0.2390 J is one joule expressed in calories.\n• “418.4 J”: 418.4 J is one hundred times too large."
+ },
+ "t_tap1": 1.55,
+ "t_next": 4.77,
+ "t_tap2": 6.03,
+ "duration": 8.05
+}

@@ -1,0 +1,39 @@
+{
+ "org": "Science Olympiad",
+ "app": "/tmp/claude-0/s/238762115250/scratchpad/thirty/scioly/app.mp4",
+ "app_in": 0.06000000000000005,
+ "tap": 1.56,
+ "app_end": 4.07,
+ "music": {
+  "tense": "/home/user/compprep/tools/pov-promo/music/tense_4.mp3",
+  "lift": "/home/user/compprep/tools/pov-promo/music/lift_4.mp3"
+ },
+ "voice": "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/voice.wav",
+ "stt": "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/voice.stt.json",
+ "cues": [
+  "lunch",
+  "class"
+ ],
+ "clips": [
+  "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/c1.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/c2.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/c3.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/c4.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/c5.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/c6.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/c7.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/c8.mp4",
+  "/tmp/claude-0/s/238762115250/scratchpad/today/scioly/c9.mp4"
+ ],
+ "in": [
+  0,
+  0,
+  0,
+  0.8,
+  0,
+  0,
+  1.4,
+  0,
+  0
+ ]
+}

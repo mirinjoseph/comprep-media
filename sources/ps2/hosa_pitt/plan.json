@@ -1,0 +1,234 @@
+{
+ "font": "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
+ "black_end": false,
+ "shots": [
+  {
+   "video": "../clips/1a.mp4",
+   "vs": 0,
+   "audio": "../vo.wav",
+   "as": 0.32,
+   "dur": 2.65,
+   "caps": [
+    [
+     "hosa kids will watch",
+     0
+    ],
+    [
+     "one episode|of the pitt",
+     1.26
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/2a.mp4",
+   "vs": 0.03,
+   "audio": "../vo.wav",
+   "as": 2.97,
+   "dur": 2.78,
+   "caps": [
+    [
+     "start calling|dinner a shift",
+     0
+    ],
+    [
+     "then ask",
+     1.99
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/3a.mp4",
+   "vs": 0,
+   "audio": "../vo.wav",
+   "as": 5.75,
+   "dur": 1.94,
+   "caps": [
+    [
+     "how'd you know|I went to ILC",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/4c.mp4",
+   "vs": 0.15,
+   "audio": "../vo.wav",
+   "as": 7.69,
+   "dur": 1.0,
+   "caps": [
+    [
+     "I don't know bro",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/5a.mp4",
+   "vs": 0.03,
+   "audio": "../vo.wav",
+   "as": 8.69,
+   "dur": 2.34,
+   "caps": [
+    [
+     "you took your grandma's|blood pressure",
+     0
+    ],
+    [
+     "at christmas",
+     1.39
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/6a.mp4",
+   "vs": 0.3,
+   "audio": "../vo.wav",
+   "as": 11.03,
+   "dur": 1.46,
+   "caps": [
+    [
+     "she was asleep",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/7a.mp4",
+   "vs": 0,
+   "audio": "../vo.wav",
+   "as": 12.49,
+   "dur": 2.52,
+   "caps": [
+    [
+     "you bought a $200|stethoscope",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/8a.mp4",
+   "vs": 0.2,
+   "audio": "../vo.wav",
+   "as": 15.01,
+   "dur": 2.18,
+   "caps": [
+    [
+     "you still can't find|your own pulse",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/9a.mp4",
+   "vs": 0.18,
+   "audio": "../vo.wav",
+   "as": 17.19,
+   "dur": 1.86,
+   "caps": [
+    [
+     "you say you're good|under pressure",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/10a.mp4",
+   "vs": 0.2,
+   "audio": "../vo.wav",
+   "as": 19.05,
+   "dur": 3.16,
+   "caps": [
+    [
+     "you cried over a B+",
+     0
+    ],
+    [
+     "in biology",
+     1.95
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/11a.mp4",
+   "vs": 0.03,
+   "audio": "../vo.wav",
+   "as": 22.21,
+   "dur": 2.52,
+   "caps": [
+    [
+     "and your flashcards are|still in the plastic",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/12a.mp4",
+   "vs": 0,
+   "audio": "../vo.wav",
+   "as": 24.73,
+   "dur": 1.78,
+   "caps": [
+    [
+     "I do mine|every day",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "../clips/13a.mp4",
+   "vs": 0.03,
+   "audio": "../vo.wav",
+   "as": 26.51,
+   "dur": 2.5,
+   "caps": [
+    [
+     "see you at ILC",
+     0
+    ],
+    [
+     "how I got there",
+     1.51
+    ]
+   ]
+  },
+  {
+   "video": "../clips/14a.mp4",
+   "vs": 1.3,
+   "audio": "../vo.wav",
+   "as": 29.01,
+   "dur": 1.888,
+   "caps": [
+    [
+     "sign up at|compprep.app",
+     0
+    ]
+   ]
+  },
+  {
+   "video": "../end.mp4",
+   "vs": 0,
+   "audio": "../end.mp4",
+   "as": 0,
+   "dur": 2.2,
+   "raw": true,
+   "caps": [
+    [
+     "",
+     0
+    ]
+   ]
+  }
+ ]
+}
