@@ -1,0 +1,250 @@
+{
+ "font": "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
+ "black_end": false,
+ "shots": [
+  {
+   "video": "clips/1a.mp4",
+   "vs": 0,
+   "audio": "vo.wav",
+   "dur": 2.18,
+   "caps": [
+    [
+     "HOSA kids will get|one CPR card",
+     0
+    ]
+   ],
+   "as": 0.12,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/2b.mp4",
+   "vs": 0,
+   "audio": "vo.wav",
+   "dur": 2.715,
+   "caps": [
+    [
+     "sit in the exit row|like a surgeon",
+     0
+    ],
+    [
+     "then ask",
+     2.0
+    ]
+   ],
+   "as": 2.3,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/3b.mp4",
+   "vs": 0.08,
+   "audio": "vo.wav",
+   "dur": 1.985,
+   "caps": [
+    [
+     "how'd you know|I went to ILC",
+     0
+    ]
+   ],
+   "as": 5.015,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/4b.mp4",
+   "vs": 0.08,
+   "audio": "vo.wav",
+   "dur": 1.13,
+   "caps": [
+    [
+     "I don't know bro",
+     0
+    ]
+   ],
+   "as": 7.0,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/5d.mp4",
+   "vs": 0,
+   "audio": "vo.wav",
+   "dur": 2.07,
+   "caps": [
+    [
+     "you yelled stand back|I'm certified",
+     0
+    ]
+   ],
+   "as": 8.13,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/6a.mp4",
+   "vs": 0.3,
+   "audio": "vo.wav",
+   "dur": 1.62,
+   "caps": [
+    [
+     "the man was|taking a nap",
+     0
+    ]
+   ],
+   "as": 10.2,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/7b.mp4",
+   "vs": 0.04,
+   "audio": "vo.wav",
+   "dur": 2.06,
+   "caps": [
+    [
+     "you asked if there was|a doctor on board",
+     0
+    ]
+   ],
+   "as": 11.82,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/16.mp4",
+   "vs": 0.3,
+   "audio": "vo.wav",
+   "dur": 1.05,
+   "caps": [
+    [
+     "just so you could say",
+     0
+    ]
+   ],
+   "as": 13.88,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/8d.mp4",
+   "vs": 1.09,
+   "audio": "vo.wav",
+   "dur": 0.95,
+   "caps": [
+    [
+     "almost",
+     0
+    ]
+   ],
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p",
+   "as": 14.93
+  },
+  {
+   "video": "clips/9a.mp4",
+   "vs": 0.02,
+   "audio": "vo.wav",
+   "dur": 2.165,
+   "caps": [
+    [
+     "you put future surgeon|in your bio",
+     0
+    ]
+   ],
+   "as": 15.88,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/10a.mp4",
+   "vs": 0.3,
+   "audio": "vo.wav",
+   "dur": 1.77,
+   "caps": [
+    [
+     "you can't open|a band-aid",
+     0
+    ]
+   ],
+   "as": 18.045,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "clips/11b.mp4",
+   "vs": 0,
+   "audio": "vo.wav",
+   "dur": 1.76,
+   "caps": [
+    [
+     "and you haven't taken|one practice test",
+     0
+    ]
+   ],
+   "as": 19.815,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p"
+  },
+  {
+   "video": "img/n15.png",
+   "vs": 0,
+   "audio": "vo.wav",
+   "dur": 0.945,
+   "caps": [
+    [
+     "all season",
+     0
+    ]
+   ],
+   "vf": "zoompan=z='1.0+0.0022*on':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/3':d=1:s=1440x1080:fps=30,format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p",
+   "as": 21.575
+  },
+  {
+   "video": "clips/12a.mp4",
+   "vs": 0.04,
+   "audio": "vo.wav",
+   "dur": 1.54,
+   "caps": [
+    [
+     "I take one|every day",
+     0
+    ]
+   ],
+   "as": 22.52,
+   "vf": "format=gbrp,curves=all='0/0 0.25/0.26 0.55/0.61 1/1',vibrance=intensity=0.12,format=yuv444p,crop=1600:1200:160:0"
+  },
+  {
+   "video": "clips/13b.mp4",
+   "vs": 0,
+   "audio": "vo.wav",
+   "dur": 2.675,
+   "caps": [
+    [
+     "see you at ILC",
+     0
+    ],
+    [
+     "how I got there",
+     1.76
+    ]
+   ],
+   "as": 24.06
+  },
+  {
+   "video": "clips/14b.mp4",
+   "vs": 0.02,
+   "audio": "vo.wav",
+   "dur": 1.865,
+   "caps": [
+    [
+     "sign up at|compprep.app",
+     0
+    ]
+   ],
+   "as": 26.735
+  },
+  {
+   "video": "end.mp4",
+   "vs": 0,
+   "audio": "end.mp4",
+   "as": 0,
+   "dur": 2.2,
+   "raw": true,
+   "caps": [
+    [
+     "",
+     0
+    ]
+   ]
+  }
+ ]
+}
